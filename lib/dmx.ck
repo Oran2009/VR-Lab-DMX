@@ -1,4 +1,5 @@
 @import "global.ck"
+@import "DMX.chug"
 
 public class DMXWrapper {
     static DMX dmx;
