@@ -1,4 +1,5 @@
 @import "ChuGUI"
+@import "view.ck"
 @import "../lib/global.ck"
 @import "../lib/dmx.ck"
 
